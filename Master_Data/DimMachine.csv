@@ -1,0 +1,51 @@
+Machine_ID,Factory_ID,Machine_Name,Machine_Type,Production_Line,Installation_Date,Machine_Status
+MCH001,FAC001,Machine 001,Cutting Machine,Line 2,2020-01-05,Active
+MCH002,FAC001,Machine 002,Cutting Machine,Line 1,2022-12-19,Active
+MCH003,FAC001,Machine 003,CNC Machine,Line 2,2024-08-18,Active
+MCH004,FAC001,Machine 004,Cutting Machine,Line 5,2019-11-29,Active
+MCH005,FAC001,Machine 005,Welding Machine,Line 1,2023-09-26,Active
+MCH006,FAC001,Machine 006,Welding Machine,Line 3,2020-10-16,Active
+MCH007,FAC001,Machine 007,CNC Machine,Line 1,2022-11-22,Active
+MCH008,FAC001,Machine 008,Painting Machine,Line 3,2024-11-20,Active
+MCH009,FAC001,Machine 009,Cutting Machine,Line 1,2021-02-12,Active
+MCH010,FAC001,Machine 010,Welding Machine,Line 3,2025-06-17,Active
+MCH011,FAC001,Machine 011,Welding Machine,Line 5,2022-01-28,Under Maintenance
+MCH012,FAC001,Machine 012,Assembly Machine,Line 1,2020-05-13,Active
+MCH013,FAC001,Machine 013,Cutting Machine,Line 3,2024-02-03,Active
+MCH014,FAC001,Machine 014,Cutting Machine,Line 5,2024-02-07,Active
+MCH015,FAC001,Machine 015,CNC Machine,Line 2,2025-04-19,Active
+MCH016,FAC001,Machine 016,Welding Machine,Line 5,2025-01-17,Active
+MCH017,FAC001,Machine 017,Welding Machine,Line 1,2019-11-29,Active
+MCH018,FAC001,Machine 018,Cutting Machine,Line 5,2025-07-21,Under Maintenance
+MCH019,FAC001,Machine 019,Welding Machine,Line 1,2025-11-27,Under Maintenance
+MCH020,FAC001,Machine 020,CNC Machine,Line 4,2020-04-30,Active
+MCH021,FAC001,Machine 021,CNC Machine,Line 2,2021-08-01,Active
+MCH022,FAC001,Machine 022,Painting Machine,Line 3,2019-11-09,Active
+MCH023,FAC001,Machine 023,Assembly Machine,Line 1,2023-11-10,Active
+MCH024,FAC001,Machine 024,Assembly Machine,Line 5,2019-02-26,Active
+MCH025,FAC001,Machine 025,Painting Machine,Line 1,2021-08-04,Active
+MCH026,FAC001,Machine 026,Cutting Machine,Line 5,2023-11-01,Active
+MCH027,FAC001,Machine 027,CNC Machine,Line 3,2024-09-12,Active
+MCH028,FAC001,Machine 028,Assembly Machine,Line 2,2022-02-17,Active
+MCH029,FAC001,Machine 029,CNC Machine,Line 2,2022-04-24,Active
+MCH030,FAC001,Machine 030,Painting Machine,Line 3,2025-01-07,Active
+MCH031,FAC002,Machine 031,CNC Machine,Line 4,2020-08-16,Active
+MCH032,FAC002,Machine 032,Welding Machine,Line 4,2019-08-02,Active
+MCH033,FAC002,Machine 033,CNC Machine,Line 3,2023-12-22,Active
+MCH034,FAC002,Machine 034,Cutting Machine,Line 5,2024-10-23,Under Maintenance
+MCH035,FAC002,Machine 035,CNC Machine,Line 1,2024-04-09,Active
+MCH036,FAC002,Machine 036,Welding Machine,Line 4,2021-01-01,Under Maintenance
+MCH037,FAC002,Machine 037,Cutting Machine,Line 2,2019-10-21,Active
+MCH038,FAC002,Machine 038,Cutting Machine,Line 2,2024-11-13,Active
+MCH039,FAC002,Machine 039,Painting Machine,Line 3,2025-07-05,Under Maintenance
+MCH040,FAC002,Machine 040,Painting Machine,Line 3,2021-07-02,Active
+MCH041,FAC002,Machine 041,Welding Machine,Line 3,2024-10-03,Active
+MCH042,FAC002,Machine 042,Assembly Machine,Line 4,2024-01-17,Under Maintenance
+MCH043,FAC002,Machine 043,Welding Machine,Line 3,2025-10-15,Under Maintenance
+MCH044,FAC002,Machine 044,Painting Machine,Line 3,2019-12-20,Active
+MCH045,FAC002,Machine 045,CNC Machine,Line 5,2025-09-16,Active
+MCH046,FAC002,Machine 046,Painting Machine,Line 3,2023-10-02,Active
+MCH047,FAC002,Machine 047,Cutting Machine,Line 2,2025-08-05,Under Maintenance
+MCH048,FAC002,Machine 048,CNC Machine,Line 5,2019-04-15,Active
+MCH049,FAC002,Machine 049,Cutting Machine,Line 1,2021-11-21,Active
+MCH050,FAC002,Machine 050,Welding Machine,Line 4,2023-06-21,Active

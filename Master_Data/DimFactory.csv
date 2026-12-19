@@ -1,0 +1,3 @@
+Factory_ID,Factory_Name,City,State,Factory_Type,Production_Capacity,Status
+FAC001,Hypothetical Facility A,Pune,Maharashtra,Vehicle Assembly,150,Active
+FAC002,Hypothetical Facility B,Nashik,Maharashtra,Component Assembly,100,Active

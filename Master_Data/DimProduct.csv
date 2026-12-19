@@ -1,0 +1,7 @@
+Product_ID,Product_Name,Variant,Fuel_Type,Transmission,Standard_Cost,Selling_Price
+PRD001,Scorpio-N (Simulated),Variant A,Diesel,Manual,1160775,2357913
+PRD002,Scorpio-N (Simulated),Variant B,Diesel,Automatic,1323673,1664167
+PRD003,Scorpio-N (Simulated),Variant C,Diesel,Automatic,1687281,1720571
+PRD004,Scorpio-N (Simulated),Variant D,Petrol,Manual,1791267,1797562
+PRD005,Scorpio-N (Simulated),Variant E,Diesel,Manual,1317428,2342892
+PRD006,Scorpio-N (Simulated),Variant F,Diesel,Automatic,1082844,1422402

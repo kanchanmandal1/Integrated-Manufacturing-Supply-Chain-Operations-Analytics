@@ -1,0 +1,81 @@
+Material_ID,Material_Name,Material_Category,Unit_of_Measure,Standard_Cost,Reorder_Level,Safety_Stock
+MAT001,Steel Sheet 1,Steel,Litres,13702.95,605,154
+MAT002,Steel Bar 2,Steel,Pieces,9437.02,119,84
+MAT003,Steel Plate 3,Steel,Litres,10544.4,499,161
+MAT004,Copper Wire 4,Copper,Litres,13304.93,242,111
+MAT005,Wiring Harness 5,Wiring,Kg,1455.03,826,105
+MAT006,Control Unit 6,Control,Meters,7010.69,674,144
+MAT007,Bearing 7,Bearing,Kg,8882.96,441,68
+MAT008,Hydraulic Pump 8,Hydraulic,Litres,630.58,882,73
+MAT009,Fastener 9,Fastener,Meters,1949.55,363,72
+MAT010,Plastic Panel 10,Plastic,Litres,3276.52,104,122
+MAT011,PVC Component 11,PVC,Litres,12638.24,983,113
+MAT012,Plastic Resin 12,Plastic,Meters,10507.71,919,163
+MAT013,Rubber Seal 13,Rubber,Pieces,14544.58,205,177
+MAT014,Rubber Hose 14,Rubber,Meters,11938.03,930,38
+MAT015,Tyre Component 15,Tyre,Litres,11173.44,445,136
+MAT016,Packaging Carton 16,Packaging,Kg,12547.9,492,159
+MAT017,Lubricating Oil 17,Lubricating,Pieces,919.99,733,20
+MAT018,Insulation Sheet 18,Insulation,Meters,3791.13,737,137
+MAT019,Steel Sheet 19,Steel,Litres,2783.85,336,136
+MAT020,Steel Bar 20,Steel,Pieces,14325.24,803,88
+MAT021,Steel Plate 21,Steel,Kg,10964.09,175,173
+MAT022,Copper Wire 22,Copper,Litres,2421.76,185,48
+MAT023,Wiring Harness 23,Wiring,Kg,1422.4,146,113
+MAT024,Control Unit 24,Control,Kg,14693.68,552,163
+MAT025,Bearing 25,Bearing,Kg,11462.3,440,58
+MAT026,Hydraulic Pump 26,Hydraulic,Litres,2639.37,833,120
+MAT027,Fastener 27,Fastener,Meters,768.48,857,88
+MAT028,Plastic Panel 28,Plastic,Litres,727.29,322,157
+MAT029,PVC Component 29,PVC,Kg,14004.87,707,20
+MAT030,Plastic Resin 30,Plastic,Litres,9897.47,615,35
+MAT031,Rubber Seal 31,Rubber,Litres,14161.18,357,147
+MAT032,Rubber Hose 32,Rubber,Litres,14106.44,763,159
+MAT033,Tyre Component 33,Tyre,Kg,8621.84,644,180
+MAT034,Packaging Carton 34,Packaging,Pieces,8206.97,712,31
+MAT035,Lubricating Oil 35,Lubricating,Meters,12315.38,267,93
+MAT036,Insulation Sheet 36,Insulation,Meters,2977.08,496,31
+MAT037,Steel Sheet 37,Steel,Meters,5690.02,352,54
+MAT038,Steel Bar 38,Steel,Meters,1114.27,875,112
+MAT039,Steel Plate 39,Steel,Kg,10240.12,517,134
+MAT040,Copper Wire 40,Copper,Pieces,7465.76,925,133
+MAT041,Wiring Harness 41,Wiring,Pieces,14052.89,475,183
+MAT042,Control Unit 42,Control,Pieces,12062.04,860,183
+MAT043,Bearing 43,Bearing,Kg,6380.89,291,196
+MAT044,Hydraulic Pump 44,Hydraulic,Meters,6218.63,195,171
+MAT045,Fastener 45,Fastener,Meters,13964.82,136,31
+MAT046,Plastic Panel 46,Plastic,Pieces,10213.68,378,118
+MAT047,PVC Component 47,PVC,Pieces,5697.05,980,81
+MAT048,Plastic Resin 48,Plastic,Litres,12405.54,441,160
+MAT049,Rubber Seal 49,Rubber,Meters,1544.77,711,159
+MAT050,Rubber Hose 50,Rubber,Pieces,13585.46,175,28
+MAT051,Tyre Component 51,Tyre,Meters,14354.17,834,147
+MAT052,Packaging Carton 52,Packaging,Litres,8622.9,466,163
+MAT053,Lubricating Oil 53,Lubricating,Pieces,1420.98,495,44
+MAT054,Insulation Sheet 54,Insulation,Litres,10104.15,583,72
+MAT055,Steel Sheet 55,Steel,Meters,11730.38,138,128
+MAT056,Steel Bar 56,Steel,Pieces,7441.58,497,141
+MAT057,Steel Plate 57,Steel,Pieces,11068.68,832,94
+MAT058,Copper Wire 58,Copper,Kg,14531.35,108,93
+MAT059,Wiring Harness 59,Wiring,Kg,9292.36,352,26
+MAT060,Control Unit 60,Control,Kg,10529.49,269,156
+MAT061,Bearing 61,Bearing,Kg,13383.86,293,24
+MAT062,Hydraulic Pump 62,Hydraulic,Pieces,1318.32,438,155
+MAT063,Fastener 63,Fastener,Litres,12953.92,441,164
+MAT064,Plastic Panel 64,Plastic,Meters,13620.02,400,151
+MAT065,PVC Component 65,PVC,Litres,5675.08,514,38
+MAT066,Plastic Resin 66,Plastic,Pieces,5700.91,266,110
+MAT067,Rubber Seal 67,Rubber,Kg,13600.0,138,145
+MAT068,Rubber Hose 68,Rubber,Meters,3842.55,853,145
+MAT069,Tyre Component 69,Tyre,Kg,11127.56,555,80
+MAT070,Packaging Carton 70,Packaging,Meters,9755.69,100,150
+MAT071,Lubricating Oil 71,Lubricating,Pieces,3600.72,604,132
+MAT072,Insulation Sheet 72,Insulation,Pieces,13035.56,216,153
+MAT073,Steel Sheet 73,Steel,Kg,231.71,771,192
+MAT074,Steel Bar 74,Steel,Pieces,4874.16,179,137
+MAT075,Steel Plate 75,Steel,Pieces,14894.82,328,183
+MAT076,Copper Wire 76,Copper,Meters,10446.4,540,165
+MAT077,Wiring Harness 77,Wiring,Meters,9459.51,625,162
+MAT078,Control Unit 78,Control,Meters,14937.68,665,137
+MAT079,Bearing 79,Bearing,Meters,13522.31,111,93
+MAT080,Hydraulic Pump 80,Hydraulic,Litres,915.07,457,171

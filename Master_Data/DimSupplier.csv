@@ -1,0 +1,101 @@
+Supplier_ID,Supplier_Name,Supplier_Category,City,State,Supplier_Rating,Payment_Terms,Supplier_Status
+SUP001,"Choudhury, Bakshi and Maharaj",Fasteners,Rajahmundry,Chhattisgarh,4.49,45 Days,Active
+SUP002,"Chaudry, Chahal and Sami",Hydraulic Components,Ludhiana,Assam,4.0,45 Days,Active
+SUP003,Kaul PLC,Aluminium Parts,Kishanganj,Gujarat,2.75,45 Days,Inactive
+SUP004,"Saini, Kannan and Sen",Electric Motors,Chennai,Tripura,4.0,60 Days,Active
+SUP005,Sami LLC,Rubber Components,Bhatpara,Gujarat,2.64,60 Days,Inactive
+SUP006,Chaudry-Chanda,Rubber Components,Jalandhar,Kerala,2.5,60 Days,Active
+SUP007,Lalla-Bassi,Steel Sheets,Jorhat,Bihar,3.26,30 Days,Active
+SUP008,Brar-Memon,Plastic Components,Gangtok,Gujarat,3.23,45 Days,Active
+SUP009,"Boase, Bath and Kari",Electrical Components,Vijayawada,West Bengal,2.62,60 Days,Inactive
+SUP010,Chaudhuri Group,Aluminium Parts,Malda,Rajasthan,3.46,60 Days,Inactive
+SUP011,Gaba-Prabhakar,Plastic Components,Bhagalpur,Sikkim,2.62,45 Days,Active
+SUP012,Bora-Garg,Electric Motors,Ujjain,Manipur,3.63,30 Days,Inactive
+SUP013,Madan-Kanda,Plastic Components,Pimpri-Chinchwad,Haryana,4.91,30 Days,Active
+SUP014,Mutti Group,Plastic Components,Amritsar,Gujarat,2.54,30 Days,Inactive
+SUP015,"Murty, Kala and Tata",Fasteners,Berhampore,Chhattisgarh,4.02,60 Days,Active
+SUP016,Dewan-Koshy,Aluminium Parts,Bhimavaram,Maharashtra,4.77,60 Days,Active
+SUP017,"Rastogi, Pathak and Kanda",Hydraulic Components,Danapur,Meghalaya,4.39,30 Days,Active
+SUP018,Batta Inc,Rubber Components,Kozhikode,Uttar Pradesh,3.87,30 Days,Active
+SUP019,"Sami, Bhatt and Rajan",Copper Wire,Kavali,Manipur,4.44,30 Days,Active
+SUP020,"Krishnamurthy, Apte and Contractor",Industrial Bearings,Mau,Bihar,3.99,60 Days,Active
+SUP021,Saran-Dugar,Hydraulic Components,Delhi,Telangana,3.93,60 Days,Active
+SUP022,"Lall, Tella and Gokhale",Hydraulic Components,Bihar Sharif,Uttarakhand,4.61,15 Days,Active
+SUP023,"Tripathi, Issac and Dua",Electric Motors,Nanded,Nagaland,3.97,15 Days,Inactive
+SUP024,"Acharya, Naik and Suresh",Plastic Components,Gorakhpur,Kerala,3.24,15 Days,Active
+SUP025,Khatri-Bhardwaj,Plastic Components,Tezpur,Assam,4.97,60 Days,Active
+SUP026,Sunder Inc,Hydraulic Components,Warangal,Sikkim,2.51,45 Days,Active
+SUP027,Gandhi-Lanka,Steel Sheets,Rajpur Sonarpur,Nagaland,4.28,45 Days,Active
+SUP028,"Iyer, Muni and Rastogi",Electric Motors,Bahraich,Mizoram,4.82,30 Days,Active
+SUP029,Dara-Kota,Fasteners,Rajkot,Karnataka,4.63,60 Days,Active
+SUP030,Karpe PLC,Steel Sheets,Chennai,Assam,2.66,45 Days,Active
+SUP031,"Bhargava, Karnik and Bir",Hydraulic Components,Bathinda,Assam,4.16,60 Days,Inactive
+SUP032,"Khanna, Mallick and Sunder",Rubber Components,Panvel,Chhattisgarh,4.72,15 Days,Active
+SUP033,"Solanki, Kibe and Solanki",Electric Motors,Jhansi,Bihar,4.93,45 Days,Active
+SUP034,Sankar LLC,Electric Motors,Bulandshahr,Manipur,3.9,45 Days,Active
+SUP035,"Bhagat, Chaudhari and Bhat",Fasteners,Sonipat,Uttar Pradesh,2.6,45 Days,Active
+SUP036,Kothari and Sons,Electrical Components,Jorhat,Manipur,2.56,15 Days,Active
+SUP037,Sami and Sons,Fasteners,Surendranagar Dudhrej,Haryana,3.69,15 Days,Inactive
+SUP038,Savant PLC,Industrial Bearings,Dhanbad,Rajasthan,4.77,45 Days,Active
+SUP039,"Aurora, Chander and Khalsa",Industrial Bearings,Vellore,Meghalaya,4.86,45 Days,Active
+SUP040,Kala-Rattan,Aluminium Parts,Dehradun,Madhya Pradesh,2.9,30 Days,Active
+SUP041,Ramakrishnan LLC,Plastic Components,Baranagar,Maharashtra,2.76,60 Days,Inactive
+SUP042,"Sur, Dubey and Gupta",Industrial Bearings,Bellary,Arunachal Pradesh,4.73,45 Days,Inactive
+SUP043,"Bhat, Murthy and Bhandari",Electrical Components,Bhimavaram,Meghalaya,2.81,15 Days,Active
+SUP044,"Wali, Dugar and Bhandari",Steel Sheets,Gaya,Assam,3.18,45 Days,Active
+SUP045,"Bir, Keer and Raval",Plastic Components,Jehanabad,Haryana,4.55,15 Days,Active
+SUP046,"Baral, Bumb and Saini",Fasteners,Bhilwara,Gujarat,2.91,45 Days,Active
+SUP047,"Murthy, Khare and Lanka",Electric Motors,Mira-Bhayandar,Sikkim,4.23,30 Days,Inactive
+SUP048,"Mital, Shankar and Mutti",Hydraulic Components,Bangalore,Manipur,4.86,30 Days,Inactive
+SUP049,"Chaudhry, Borah and Yogi",Hydraulic Components,Guna,Himachal Pradesh,4.26,15 Days,Active
+SUP050,Palla Inc,Steel Sheets,Uluberia,Jharkhand,3.13,60 Days,Active
+SUP051,Sarma PLC,Fasteners,Pudukkottai,Uttar Pradesh,3.74,15 Days,Active
+SUP052,"Wadhwa, Anand and Mistry",Steel Sheets,Guntur,Himachal Pradesh,4.99,45 Days,Active
+SUP053,Chhabra Ltd,Copper Wire,Darbhanga,Jharkhand,3.76,30 Days,Active
+SUP054,"Kade, Oza and Jani",Electric Motors,Dibrugarh,Meghalaya,3.36,15 Days,Active
+SUP055,Behl-Chanda,Copper Wire,Bally,Arunachal Pradesh,3.83,30 Days,Inactive
+SUP056,Nath and Sons,Rubber Components,Nanded,Telangana,3.11,60 Days,Active
+SUP057,Sane-Andra,Hydraulic Components,Aurangabad,Tamil Nadu,3.09,45 Days,Active
+SUP058,Banik LLC,Hydraulic Components,Chinsurah,Chhattisgarh,3.68,30 Days,Active
+SUP059,Morar LLC,Rubber Components,Secunderabad,Gujarat,3.84,60 Days,Inactive
+SUP060,"Krish, Chauhan and Pandya",Steel Sheets,Udupi,Telangana,2.88,45 Days,Active
+SUP061,Khalsa and Sons,Aluminium Parts,Haridwar,Andhra Pradesh,3.98,45 Days,Inactive
+SUP062,Natarajan Group,Aluminium Parts,Shimoga,Goa,4.28,45 Days,Active
+SUP063,"Chokshi, Raja and Barad",Industrial Bearings,Korba,Gujarat,4.11,60 Days,Active
+SUP064,Palla-Mody,Steel Sheets,Rajahmundry,Andhra Pradesh,3.49,45 Days,Active
+SUP065,"Hans, Rastogi and Narasimhan",Hydraulic Components,Coimbatore,Tripura,2.84,60 Days,Active
+SUP066,Panchal-Upadhyay,Plastic Components,Jorhat,Karnataka,3.02,45 Days,Active
+SUP067,D’Alia LLC,Electrical Components,Amaravati,Himachal Pradesh,3.14,60 Days,Inactive
+SUP068,Chopra PLC,Electrical Components,Hapur,Telangana,4.96,60 Days,Inactive
+SUP069,Sarin-Vaidya,Steel Sheets,Kharagpur,Odisha,3.1,60 Days,Active
+SUP070,Kumar Inc,Electric Motors,Mumbai,Mizoram,4.75,45 Days,Active
+SUP071,"Hegde, Patla and Sankar",Plastic Components,Bathinda,Punjab,3.2,45 Days,Inactive
+SUP072,Dash-Mital,Aluminium Parts,Alappuzha,Karnataka,4.64,30 Days,Inactive
+SUP073,Merchant-Datta,Steel Sheets,Bidar,Sikkim,4.11,45 Days,Active
+SUP074,Ghosh-Mitra,Hydraulic Components,Motihari,Uttarakhand,4.46,60 Days,Inactive
+SUP075,Modi LLC,Aluminium Parts,Chinsurah,Uttar Pradesh,3.43,15 Days,Active
+SUP076,"Nagy, Shroff and Sathe",Plastic Components,Kakinada,Mizoram,2.51,60 Days,Active
+SUP077,Gara-Chad,Copper Wire,Kottayam,Sikkim,3.71,45 Days,Inactive
+SUP078,"Nayak, Chander and Keer",Plastic Components,Kamarhati,Uttar Pradesh,2.94,60 Days,Active
+SUP079,Din Inc,Electric Motors,Sambalpur,Meghalaya,2.95,60 Days,Inactive
+SUP080,"Bora, Shah and Sachdeva",Hydraulic Components,Yamunanagar,Meghalaya,4.62,15 Days,Inactive
+SUP081,Kohli-Divan,Steel Sheets,Aligarh,Tripura,3.86,45 Days,Active
+SUP082,Kanda-Goda,Rubber Components,Dhanbad,Nagaland,3.16,30 Days,Active
+SUP083,Dara Group,Rubber Components,Madhyamgram,Sikkim,4.95,45 Days,Active
+SUP084,"Nadig, Savant and Thaman",Hydraulic Components,Motihari,Manipur,4.08,30 Days,Active
+SUP085,Soman Group,Steel Sheets,Shahjahanpur,Uttarakhand,3.94,60 Days,Active
+SUP086,"Malhotra, Verma and Sundaram",Electric Motors,Panipat,Manipur,3.08,60 Days,Active
+SUP087,Mangal and Sons,Industrial Bearings,Thanjavur,Karnataka,2.56,15 Days,Inactive
+SUP088,"Buch, Devi and Dora",Steel Sheets,Yamunanagar,Tamil Nadu,4.99,30 Days,Active
+SUP089,Kala Inc,Electric Motors,Vellore,Karnataka,4.71,60 Days,Active
+SUP090,"Shukla, Sagar and Bhatia",Electric Motors,Bidar,Madhya Pradesh,4.82,15 Days,Active
+SUP091,"Bahri, Rai and Sood",Electric Motors,Nagercoil,Jharkhand,3.93,60 Days,Active
+SUP092,Saini-Yohannan,Industrial Bearings,Morbi,Haryana,3.24,15 Days,Inactive
+SUP093,Sarin-Sunder,Fasteners,Pali,Karnataka,3.17,45 Days,Inactive
+SUP094,"Ravel, Gandhi and Sibal",Copper Wire,Deoghar,Andhra Pradesh,3.89,45 Days,Active
+SUP095,Bala-Chacko,Electrical Components,Bhavnagar,West Bengal,4.83,30 Days,Inactive
+SUP096,Gopal-Bedi,Copper Wire,Nadiad,Karnataka,4.04,30 Days,Active
+SUP097,Sha LLC,Copper Wire,Nadiad,Himachal Pradesh,3.14,30 Days,Active
+SUP098,Krishnan-Bumb,Electrical Components,Surat,Telangana,4.35,15 Days,Active
+SUP099,"Ben, Palla and Kapur",Rubber Components,Thane,Tripura,3.4,15 Days,Active
+SUP100,Kota and Sons,Fasteners,Jamnagar,Haryana,3.55,30 Days,Active

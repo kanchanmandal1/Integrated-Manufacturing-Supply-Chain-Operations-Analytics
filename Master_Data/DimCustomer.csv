@@ -1,0 +1,201 @@
+Customer_ID,Customer_Name,Customer_Type,City,State,Region
+CUS001,Uluberia Motors 001,Fleet Customer,Guna,Rajasthan,South
+CUS002,Ahmedabad Motors 002,Dealership,Unnao,Bihar,South
+CUS003,Mirzapur Motors 003,Dealership,Jamnagar,Maharashtra,East
+CUS004,Nagaon Motors 004,Dealership,Tadepalligudem,Uttar Pradesh,South
+CUS005,Kirari Suleman Nagar Motors 005,Dealership,Guntakal,Himachal Pradesh,North
+CUS006,Sambalpur Motors 006,Fleet Customer,Alwar,Manipur,East
+CUS007,Madhyamgram Motors 007,Dealership,Naihati,Andhra Pradesh,Central
+CUS008,Anantapur Motors 008,Dealership,Morbi,Gujarat,South
+CUS009,Rampur Motors 009,Fleet Customer,Parbhani,Punjab,North
+CUS010,Miryalaguda Motors 010,Fleet Customer,Hazaribagh,Gujarat,North
+CUS011,New Delhi Motors 011,Dealership,Unnao,Nagaland,Central
+CUS012,Fatehpur Motors 012,Fleet Customer,Sultan Pur Majra,Uttar Pradesh,South
+CUS013,Tiruchirappalli Motors 013,Fleet Customer,Korba,Madhya Pradesh,South
+CUS014,Farrukhabad Motors 014,Dealership,Bhalswa Jahangir Pur,Nagaland,South
+CUS015,Khandwa Motors 015,Fleet Customer,Nagercoil,Tamil Nadu,East
+CUS016,Gopalpur Motors 016,Fleet Customer,Chandrapur,Haryana,East
+CUS017,Nellore Motors 017,Dealership,Jamshedpur,Telangana,East
+CUS018,Nellore Motors 018,Dealership,Karawal Nagar,Himachal Pradesh,East
+CUS019,Salem Motors 019,Dealership,Sagar,Haryana,West
+CUS020,Mangalore Motors 020,Dealership,Kanpur,Tamil Nadu,South
+CUS021,Panipat Motors 021,Fleet Customer,Meerut,Nagaland,East
+CUS022,Cuttack Motors 022,Dealership,Kota,West Bengal,North
+CUS023,Chapra Motors 023,Dealership,Nandyal,Meghalaya,Central
+CUS024,Mau Motors 024,Fleet Customer,Faridabad,Himachal Pradesh,South
+CUS025,Raipur Motors 025,Dealership,Rewa,Meghalaya,North
+CUS026,Gangtok Motors 026,Dealership,Saharanpur,Chhattisgarh,South
+CUS027,Guwahati Motors 027,Fleet Customer,Kochi,Nagaland,West
+CUS028,Medininagar Motors 028,Dealership,Nagaon,Madhya Pradesh,North
+CUS029,Mango Motors 029,Dealership,Giridih,Maharashtra,West
+CUS030,Jehanabad Motors 030,Dealership,Phagwara,Telangana,West
+CUS031,Dhule Motors 031,Fleet Customer,Bilaspur,Sikkim,East
+CUS032,Sangli-Miraj & Kupwad Motors 032,Dealership,Malegaon,Nagaland,Central
+CUS033,Sangli-Miraj & Kupwad Motors 033,Fleet Customer,Alappuzha,Manipur,West
+CUS034,Jalna Motors 034,Dealership,Ahmednagar,Jharkhand,South
+CUS035,Malda Motors 035,Dealership,Muzaffarpur,Himachal Pradesh,North
+CUS036,Khandwa Motors 036,Fleet Customer,Tinsukia,Haryana,East
+CUS037,Shimoga Motors 037,Fleet Customer,Madurai,Arunachal Pradesh,North
+CUS038,Aizawl Motors 038,Dealership,Bahraich,Bihar,West
+CUS039,Avadi Motors 039,Fleet Customer,Darbhanga,Mizoram,South
+CUS040,Bahraich Motors 040,Dealership,Khora ,Arunachal Pradesh,East
+CUS041,North Dumdum Motors 041,Dealership,Indore,Assam,Central
+CUS042,Ramgarh Motors 042,Dealership,Agartala,Odisha,North
+CUS043,Akola Motors 043,Dealership,Kadapa,Rajasthan,Central
+CUS044,Alwar Motors 044,Fleet Customer,Bhimavaram,Maharashtra,West
+CUS045,Mysore Motors 045,Fleet Customer,Karnal,Maharashtra,East
+CUS046,Pondicherry Motors 046,Fleet Customer,Nanded,Karnataka,North
+CUS047,Shimla Motors 047,Dealership,Rewa,Uttarakhand,East
+CUS048,Malda Motors 048,Dealership,Satna,Himachal Pradesh,Central
+CUS049,Bhiwandi Motors 049,Fleet Customer,Kottayam,Uttarakhand,South
+CUS050,Hosur Motors 050,Fleet Customer,Haridwar,Arunachal Pradesh,West
+CUS051,Kadapa Motors 051,Dealership,Panchkula,Rajasthan,West
+CUS052,Faridabad Motors 052,Dealership,Shimoga,Nagaland,North
+CUS053,Tumkur Motors 053,Fleet Customer,Shivpuri,Bihar,East
+CUS054,Narasaraopet Motors 054,Fleet Customer,Kozhikode,Jharkhand,North
+CUS055,Suryapet Motors 055,Fleet Customer,Tiruchirappalli,Haryana,East
+CUS056,Surendranagar Dudhrej Motors 056,Fleet Customer,Jamnagar,Meghalaya,South
+CUS057,Danapur Motors 057,Dealership,Vijayanagaram,Uttarakhand,Central
+CUS058,Chittoor Motors 058,Fleet Customer,Sirsa,Nagaland,Central
+CUS059,Yamunanagar Motors 059,Fleet Customer,Khora ,Mizoram,South
+CUS060,Coimbatore Motors 060,Fleet Customer,Vijayanagaram,Karnataka,West
+CUS061,Delhi Motors 061,Dealership,Bihar Sharif,Uttarakhand,West
+CUS062,Jalgaon Motors 062,Dealership,Siwan,Meghalaya,West
+CUS063,Thoothukudi Motors 063,Dealership,Sirsa,Karnataka,West
+CUS064,Mathura Motors 064,Dealership,Muzaffarpur,West Bengal,North
+CUS065,Varanasi Motors 065,Fleet Customer,Bhalswa Jahangir Pur,Tamil Nadu,Central
+CUS066,Kharagpur Motors 066,Fleet Customer,Shimla,Arunachal Pradesh,East
+CUS067,Ambala Motors 067,Dealership,Salem,West Bengal,West
+CUS068,Salem Motors 068,Dealership,Kanpur,Telangana,East
+CUS069,Alappuzha Motors 069,Dealership,Aurangabad,Meghalaya,North
+CUS070,Sonipat Motors 070,Fleet Customer,Jodhpur,West Bengal,South
+CUS071,Deoghar Motors 071,Fleet Customer,Ratlam,Rajasthan,South
+CUS072,Hosur Motors 072,Dealership,Tadipatri,Assam,South
+CUS073,Tumkur Motors 073,Fleet Customer,Mysore,Maharashtra,South
+CUS074,Salem Motors 074,Dealership,Rourkela,Tamil Nadu,South
+CUS075,Bhopal Motors 075,Fleet Customer,Anantapur,Uttar Pradesh,North
+CUS076,Durg Motors 076,Dealership,Dindigul,Maharashtra,Central
+CUS077,Sambalpur Motors 077,Dealership,Buxar,Sikkim,North
+CUS078,Tirunelveli Motors 078,Dealership,Vijayawada,Punjab,East
+CUS079,Udupi Motors 079,Dealership,Mehsana,Odisha,East
+CUS080,Ahmednagar Motors 080,Fleet Customer,Rohtak,Manipur,North
+CUS081,Bangalore Motors 081,Dealership,Tumkur,Sikkim,West
+CUS082,Srinagar Motors 082,Fleet Customer,Hapur,Odisha,South
+CUS083,Khandwa Motors 083,Fleet Customer,Sirsa,West Bengal,Central
+CUS084,Davanagere Motors 084,Fleet Customer,Karawal Nagar,Bihar,East
+CUS085,Eluru Motors 085,Dealership,Ramgarh,Jharkhand,South
+CUS086,Lucknow Motors 086,Fleet Customer,Panipat,Andhra Pradesh,East
+CUS087,Medininagar Motors 087,Dealership,Baranagar,Tripura,North
+CUS088,Medininagar Motors 088,Fleet Customer,Muzaffarnagar,Rajasthan,West
+CUS089,Udupi Motors 089,Fleet Customer,Durgapur,Rajasthan,Central
+CUS090,Thane Motors 090,Fleet Customer,Gandhidham,Arunachal Pradesh,East
+CUS091,Mira-Bhayandar Motors 091,Dealership,Sagar,Karnataka,Central
+CUS092,Akola Motors 092,Fleet Customer,Mira-Bhayandar,Uttar Pradesh,West
+CUS093,Bettiah Motors 093,Fleet Customer,Dehradun,Himachal Pradesh,East
+CUS094,Sagar Motors 094,Dealership,Raipur,Manipur,Central
+CUS095,Ajmer Motors 095,Dealership,Sikar,West Bengal,East
+CUS096,Mysore Motors 096,Dealership,Kanpur,Himachal Pradesh,South
+CUS097,Malda Motors 097,Fleet Customer,Firozabad,Odisha,West
+CUS098,Serampore Motors 098,Dealership,Muzaffarpur,Meghalaya,Central
+CUS099,Udupi Motors 099,Fleet Customer,Phagwara,Haryana,North
+CUS100,Madhyamgram Motors 100,Fleet Customer,Alappuzha,Bihar,East
+CUS101,Ranchi Motors 101,Dealership,Avadi,Meghalaya,North
+CUS102,Jalandhar Motors 102,Dealership,Siwan,Chhattisgarh,North
+CUS103,Malda Motors 103,Dealership,Panvel,Maharashtra,North
+CUS104,Vijayanagaram Motors 104,Dealership,Unnao,Punjab,South
+CUS105,Parbhani Motors 105,Fleet Customer,Uluberia,Gujarat,Central
+CUS106,Raiganj Motors 106,Fleet Customer,Mirzapur,Bihar,East
+CUS107,Tinsukia Motors 107,Dealership,Ghaziabad,Madhya Pradesh,East
+CUS108,Jhansi Motors 108,Fleet Customer,Malda,Assam,East
+CUS109,Kavali Motors 109,Dealership,Dhanbad,Uttar Pradesh,East
+CUS110,Latur Motors 110,Fleet Customer,Buxar,Gujarat,South
+CUS111,Begusarai Motors 111,Fleet Customer,Dharmavaram,Gujarat,West
+CUS112,Ozhukarai Motors 112,Dealership,Kavali,Andhra Pradesh,Central
+CUS113,Ulhasnagar Motors 113,Dealership,Panvel,Himachal Pradesh,West
+CUS114,Bhubaneswar Motors 114,Fleet Customer,Mira-Bhayandar,Andhra Pradesh,East
+CUS115,Patiala Motors 115,Fleet Customer,Pune,Goa,Central
+CUS116,Faridabad Motors 116,Fleet Customer,Bidar,Mizoram,North
+CUS117,Rajkot Motors 117,Dealership,Sultan Pur Majra,Tripura,Central
+CUS118,Anand Motors 118,Dealership,Bidhannagar,Mizoram,East
+CUS119,Srikakulam Motors 119,Dealership,Saharsa,Jharkhand,North
+CUS120,Ludhiana Motors 120,Fleet Customer,Nangloi Jat,West Bengal,West
+CUS121,Purnia Motors 121,Fleet Customer,Pallavaram,Tamil Nadu,South
+CUS122,Srinagar Motors 122,Fleet Customer,Pondicherry,Punjab,Central
+CUS123,Amritsar Motors 123,Dealership,Panipat,Punjab,South
+CUS124,Eluru Motors 124,Dealership,Malda,Mizoram,Central
+CUS125,Navi Mumbai Motors 125,Dealership,Suryapet,Telangana,West
+CUS126,Chinsurah Motors 126,Dealership,Ambattur,Maharashtra,West
+CUS127,Malda Motors 127,Fleet Customer,Vijayanagaram,Telangana,Central
+CUS128,Satara Motors 128,Fleet Customer,Satara,Sikkim,Central
+CUS129,Dindigul Motors 129,Dealership,Bhalswa Jahangir Pur,Assam,West
+CUS130,Guwahati Motors 130,Fleet Customer,Bhiwani,Bihar,Central
+CUS131,Bikaner Motors 131,Fleet Customer,Dharmavaram,Nagaland,East
+CUS132,Bhilai Motors 132,Dealership,Raichur,West Bengal,East
+CUS133,Faridabad Motors 133,Dealership,Ghaziabad,Jharkhand,West
+CUS134,Vasai-Virar Motors 134,Fleet Customer,Bhatpara,Sikkim,South
+CUS135,Rajahmundry Motors 135,Dealership,Etawah,West Bengal,East
+CUS136,Raipur Motors 136,Dealership,Chapra,Haryana,West
+CUS137,Kishanganj Motors 137,Dealership,Narasaraopet,Sikkim,South
+CUS138,Bhopal Motors 138,Fleet Customer,Darbhanga,Tamil Nadu,South
+CUS139,Sonipat Motors 139,Fleet Customer,Chennai,Goa,East
+CUS140,Buxar Motors 140,Fleet Customer,Coimbatore,Chhattisgarh,South
+CUS141,Mysore Motors 141,Dealership,Gandhinagar,Maharashtra,South
+CUS142,Mau Motors 142,Dealership,Uluberia,Jharkhand,North
+CUS143,Tezpur Motors 143,Dealership,Faridabad,Chhattisgarh,West
+CUS144,Tadipatri Motors 144,Dealership,Jodhpur,Himachal Pradesh,West
+CUS145,Khandwa Motors 145,Fleet Customer,Medininagar,Manipur,West
+CUS146,Darbhanga Motors 146,Fleet Customer,Anand,Bihar,West
+CUS147,Chinsurah Motors 147,Dealership,Anantapuram,Sikkim,Central
+CUS148,Hajipur Motors 148,Fleet Customer,Ranchi,Haryana,South
+CUS149,Khora  Motors 149,Dealership,Chennai,Gujarat,West
+CUS150,Rajpur Sonarpur Motors 150,Dealership,Rohtak,Jharkhand,South
+CUS151,Jamshedpur Motors 151,Dealership,Mehsana,Telangana,East
+CUS152,Akola Motors 152,Dealership,Nadiad,Nagaland,North
+CUS153,Orai Motors 153,Fleet Customer,Madurai,Madhya Pradesh,East
+CUS154,Junagadh Motors 154,Dealership,Jaunpur,Assam,North
+CUS155,Ramgarh Motors 155,Fleet Customer,Chapra,Madhya Pradesh,Central
+CUS156,Ramagundam Motors 156,Dealership,Machilipatnam,Andhra Pradesh,South
+CUS157,Tirunelveli Motors 157,Fleet Customer,Mirzapur,Assam,West
+CUS158,Aligarh Motors 158,Fleet Customer,Junagadh,Odisha,North
+CUS159,Loni Motors 159,Dealership,Tenali,West Bengal,East
+CUS160,Sonipat Motors 160,Fleet Customer,Thoothukudi,Tripura,Central
+CUS161,Solapur Motors 161,Dealership,Bettiah,Mizoram,North
+CUS162,Karnal Motors 162,Dealership,Siliguri,Haryana,North
+CUS163,Ulhasnagar Motors 163,Fleet Customer,Davanagere,Goa,West
+CUS164,Aurangabad Motors 164,Dealership,Kumbakonam,Manipur,Central
+CUS165,Buxar Motors 165,Fleet Customer,Satna,Chhattisgarh,North
+CUS166,Jabalpur Motors 166,Dealership,Mango,Rajasthan,West
+CUS167,Panipat Motors 167,Dealership,Nagercoil,Mizoram,South
+CUS168,Tirupati Motors 168,Dealership,Bidhannagar,Arunachal Pradesh,South
+CUS169,Arrah Motors 169,Dealership,Solapur,Rajasthan,South
+CUS170,Srikakulam Motors 170,Dealership,Surendranagar Dudhrej,Odisha,South
+CUS171,Hospet Motors 171,Dealership,Pondicherry,Punjab,North
+CUS172,Orai Motors 172,Fleet Customer,Ghaziabad,Manipur,East
+CUS173,Tiruvottiyur Motors 173,Dealership,Dibrugarh,Rajasthan,West
+CUS174,Thane Motors 174,Dealership,Bahraich,Manipur,East
+CUS175,Bharatpur Motors 175,Fleet Customer,Ichalkaranji,Madhya Pradesh,North
+CUS176,Sonipat Motors 176,Dealership,Thanjavur,Assam,West
+CUS177,Bareilly Motors 177,Fleet Customer,Anantapuram,Himachal Pradesh,Central
+CUS178,Thoothukudi Motors 178,Fleet Customer,Ballia,Sikkim,North
+CUS179,Etawah Motors 179,Dealership,Katni,Chhattisgarh,Central
+CUS180,Tirupati Motors 180,Dealership,Ozhukarai,Uttarakhand,East
+CUS181,Hajipur Motors 181,Fleet Customer,Bhusawal,Mizoram,South
+CUS182,Surat Motors 182,Fleet Customer,Tirupati,Goa,South
+CUS183,Mau Motors 183,Dealership,Nellore,Haryana,North
+CUS184,Bhatpara Motors 184,Dealership,Sagar,West Bengal,North
+CUS185,Guna Motors 185,Fleet Customer,Naihati,Tripura,North
+CUS186,Kavali Motors 186,Dealership,Jamnagar,Goa,West
+CUS187,Dehradun Motors 187,Fleet Customer,Varanasi,Maharashtra,West
+CUS188,Patiala Motors 188,Dealership,Phagwara,Jharkhand,Central
+CUS189,Muzaffarpur Motors 189,Fleet Customer,Tirupati,Uttar Pradesh,North
+CUS190,Jammu Motors 190,Dealership,Aurangabad,Manipur,North
+CUS191,Ichalkaranji Motors 191,Fleet Customer,Ambala,Mizoram,Central
+CUS192,Nanded Motors 192,Fleet Customer,Mahbubnagar,Chhattisgarh,East
+CUS193,Faridabad Motors 193,Dealership,Serampore,Nagaland,East
+CUS194,Hazaribagh Motors 194,Fleet Customer,Anantapuram,Assam,Central
+CUS195,Darbhanga Motors 195,Dealership,Anand,Chhattisgarh,Central
+CUS196,Mysore Motors 196,Dealership,Hospet,Kerala,East
+CUS197,Vijayanagaram Motors 197,Fleet Customer,Tenali,Mizoram,North
+CUS198,Noida Motors 198,Fleet Customer,Jodhpur,Kerala,East
+CUS199,Bhopal Motors 199,Dealership,Navi Mumbai,Uttarakhand,South
+CUS200,Ulhasnagar Motors 200,Fleet Customer,Agra,Jharkhand,West
